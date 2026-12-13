@@ -9,6 +9,7 @@ My LeetCode solutions and Data Structures &amp; Algorithms practice in Java.
 | [0001-two-sum](https://github.com/Ojalkramteke/LeetCode/tree/main/0001-two-sum/) | Easy |
 | [0053-maximum-subarray](https://github.com/Ojalkramteke/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ojalkramteke/LeetCode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Ojalkramteke/LeetCode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/Ojalkramteke/LeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/Ojalkramteke/LeetCode/tree/main/0238-product-of-array-except-self/) | Medium |
 ## Hash Table
@@ -37,4 +38,8 @@ My LeetCode solutions and Data Structures &amp; Algorithms practice in Java.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/Ojalkramteke/LeetCode/tree/main/0238-product-of-array-except-self/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Ojalkramteke/LeetCode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 <!---LeetCode Topics End-->
